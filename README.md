@@ -37,7 +37,7 @@ I write Python backend services and automate infrastructure. I also run a homela
 
 # GitHub Stats
 
-<p align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/summary-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/summary-light.svg" width="400" alt="GitHub activity summary">
@@ -46,9 +46,9 @@ I write Python backend services and automate infrastructure. I also run a homela
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-light.svg" width="400" alt="Most used languages">
   </picture>
-</p>
+</div>
 
-<p align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-light.svg" width="400" alt="Top public repositories">
@@ -57,14 +57,14 @@ I write Python backend services and automate infrastructure. I also run a homela
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-light.svg" width="400" alt="Most downloaded public repositories">
   </picture>
-</p>
+</div>
 
-<p align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
   </picture>
-</p>
+</div>
 
 # Socials
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishavnandi/)
