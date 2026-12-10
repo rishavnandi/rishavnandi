@@ -59,8 +59,5 @@ I write Python backend services and automate infrastructure. I also run a homela
   </picture>
 </div>
 
-<div align="center">
-</div>
-
 # Socials
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishavnandi/)
