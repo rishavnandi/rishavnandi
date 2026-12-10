@@ -36,8 +36,29 @@ I write Python backend services and automate infrastructure. I also run a homela
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 # GitHub Stats
-| <img align="center" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="rishavnandi's GitHub stats" /> | <img align="center" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages by repo" /> |
-| --- | --- |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/summary-light.svg" width="400" alt="GitHub activity summary">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-light.svg" width="400" alt="Most used languages">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-light.svg" width="400" alt="Top public repositories">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-light.svg" width="400" alt="Most downloaded public repositories">
+  </picture>
+</p>
 
 # Socials
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishavnandi/)

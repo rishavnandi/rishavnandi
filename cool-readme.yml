@@ -1,0 +1,11 @@
+user: rishavnandi
+show: [summary, languages, contributions, repos, downloads]
+count:
+  private: true
+  orgs: true
+look:
+  style: classic
+  color: github
+  animations: true
+  background: none
+  border: false
