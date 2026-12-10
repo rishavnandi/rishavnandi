@@ -1,5 +1,5 @@
 user: rishavnandi
-show: [summary, languages, repos, downloads, contributions]
+show: [summary, languages, repos, contributions]
 count:
   private: true
   orgs: true

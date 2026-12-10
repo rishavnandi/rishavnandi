@@ -54,16 +54,12 @@ I write Python backend services and automate infrastructure. I also run a homela
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-light.svg" width="400" alt="Top public repositories">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-dark.svg">
-    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-light.svg" width="400" alt="Most downloaded public repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
   </picture>
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
-    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
-  </picture>
 </div>
 
 # Socials
