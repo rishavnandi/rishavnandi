@@ -3,7 +3,7 @@
 
 - All of my projects are available at [My Portfolio](https://www.rishavnandi.com)
 
-- How to reach me [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mail@rishavnandi.com)
+- How to reach me <a href="mailto:mail@rishavnandi.com"><img align="middle" height="28" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 
 # What I Do
 
@@ -46,10 +46,9 @@ I write Python backend services and automate infrastructure. I also run a homela
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/languages-light.svg" width="400" alt="Most used languages">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
-    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
-  </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/repos-light.svg" width="400" alt="Top public repositories">
@@ -57,6 +56,13 @@ I write Python backend services and automate infrastructure. I also run a homela
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-dark.svg">
     <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/downloads-light.svg" width="400" alt="Most downloaded public repositories">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/rishavnandi/rishavnandi/cards/contributions-light.svg" width="400" alt="Notable contributions">
   </picture>
 </p>
 
